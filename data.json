@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-09",
   "totresns": {
-    "current": 2.905,
-    "rawBillions": 2905.422,
-    "weeklyChange": -58.2,
-    "status": "消耗中"
+    "current": 2.992,
+    "rawBillions": 2992.295,
+    "weeklyChange": 86.9,
+    "status": "補水中"
   },
   "vix": {
-    "value": 20.1,
+    "value": 23.9,
     "phase": "摩擦期"
   },
-  "sp500": 7405
+  "sp500": 7089
 }
